@@ -1,5 +1,5 @@
 # Edge-Decided-Network-Op
-# Edge-Decided Network Operations (EDNO)
+# Edge-Decided Network Operations 
 
 ---
 
